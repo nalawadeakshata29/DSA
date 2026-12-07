@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/nalawadeakshata29/DSA-/tree/master/0009-palindrome-number) |
 | [0633-sum-of-square-numbers](https://github.com/nalawadeakshata29/DSA-/tree/master/0633-sum-of-square-numbers) |
+| [1903-largest-odd-number-in-string](https://github.com/nalawadeakshata29/DSA-/tree/master/1903-largest-odd-number-in-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nalawadeakshata29/DSA-/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1903-largest-odd-number-in-string](https://github.com/nalawadeakshata29/DSA-/tree/master/1903-largest-odd-number-in-string) |
 ## Sorting
 |  |
 | ------- |
@@ -63,4 +65,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/nalawadeakshata29/DSA-/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1903-largest-odd-number-in-string](https://github.com/nalawadeakshata29/DSA-/tree/master/1903-largest-odd-number-in-string) |
 <!---LeetCode Topics End-->
