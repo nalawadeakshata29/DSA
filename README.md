@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/nalawadeakshata29/DSA-/tree/master/0283-move-zeroes) |
 | [0643-maximum-average-subarray-i](https://github.com/nalawadeakshata29/DSA-/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/nalawadeakshata29/DSA-/tree/master/0904-fruit-into-baskets) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/nalawadeakshata29/DSA-/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/nalawadeakshata29/DSA-/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Sliding Window
 |  |
